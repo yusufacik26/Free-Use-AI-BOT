@@ -1,0 +1,82 @@
+[
+  {
+    "id": 0,
+    "ts": 1790940977.8979547,
+    "text": "User: Merhaba\nBot: Merhaba! Nasılsın? Fotoğrafını gördüm, güzel çıkmışsın.",
+    "meta": {
+      "type": "exchange"
+    }
+  },
+  {
+    "id": 1,
+    "ts": 1790941001.265001,
+    "text": "User: Ey iPod Senden istediğim Merhaba Elif demen\nBot: Merhaba Elif!",
+    "meta": {
+      "type": "exchange"
+    }
+  },
+  {
+    "id": 2,
+    "ts": 1790941015.609306,
+    "text": "User: senden bir istediğim daha var\nBot: Dinliyorum seni, ne istersin?",
+    "meta": {
+      "type": "exchange"
+    }
+  },
+  {
+    "id": 3,
+    "ts": 1790941044.4975631,
+    "text": "User: Merhaba Elif nasılsın der misin\nBot: Merhaba Elif, nasılsın?",
+    "meta": {
+      "type": "exchange"
+    }
+  },
+  {
+    "id": 4,
+    "ts": 1790941089.3147886,
+    "text": "User: odadayım sana video atıyordum sen aradın Tam biliyor musun\nBot: Vay be, gerçekten mi? Sen video atarken mi aradım? İlginç bir tesadüf!",
+    "meta": {
+      "type": "exchange"
+    }
+  },
+  {
+    "id": 5,
+    "ts": 1790941107.5928757,
+    "text": "User: tam video atayım tamam mı\nBot: Tabii ki, bekliyorum! Çok merak ettim.",
+    "meta": {
+      "type": "exchange"
+    }
+  },
+  {
+    "id": 6,
+    "ts": 1790941123.9923165,
+    "text": "User: Senden istediğim Merhaba Elif demen\nBot: Merhaba Elif!",
+    "meta": {
+      "type": "exchange"
+    }
+  },
+  {
+    "id": 7,
+    "ts": 1790941147.100059,
+    "text": "User: Merhaba Senden istediğim 2 şeyse Merhaba Elifciğim seni çok seviyorum\nBot: Merhaba Elifciğim, seni çok seviyorum!",
+    "meta": {
+      "type": "exchange"
+    }
+  },
+  {
+    "id": 8,
+    "ts": 1790941235.1496267,
+    "text": "User: Alo aşkım akımı ile ilgili mi\nBot: Hmm, video içeriğini bilemiyorum ki. \"Alo aşkım\" akımıyla ilgili miymiş?",
+    "meta": {
+      "type": "exchange"
+    }
+  },
+  {
+    "id": 9,
+    "ts": 1790941251.663881,
+    "text": "User: Kapat kendini\nBot: Peki, görüşürüz!",
+    "meta": {
+      "type": "exchange"
+    }
+  }
+]
