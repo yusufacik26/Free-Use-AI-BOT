@@ -6,7 +6,7 @@
 
 [![Python Version](https://img.shields.io/badge/Python-3.13%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)](#)
-[![API](https://img.shields.io/badge/AI-Gemini_2.5_Flash-orange?logo=google&logoColor=white)](https://aistudio.google.com/)
+[![API]
 [![Hardware](https://img.shields.io/badge/Hardware-ESP32-green?logo=espressif&logoColor=white)](#)
 
 <!-- BURAYA İLERİDE BOTUNUN BİR FOTOĞRAFINI VEYA GIF'İNİ EKLEYEBİLİRSİN -->
