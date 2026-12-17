@@ -2,7 +2,7 @@
 
 from google import genai
 
-API_KEY = "AIzaSyCDhCviFvyHg1Dsh47bnhmN9c0s2UTVuYs"
+API_KEY = "YOUR API KEY"
 client = genai.Client(api_key=API_KEY)
 
 print("Senin hesabına açık olan Gemini Modelleri:")
